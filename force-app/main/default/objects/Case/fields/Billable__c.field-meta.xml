@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Billable__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Flags whether the service request incurs customer charges.</description>
+    <inlineHelpText>Checked when the repair is out of warranty and billable.</inlineHelpText>
+    <label>Billable</label>
+    <type>Checkbox</type>
+</CustomField>

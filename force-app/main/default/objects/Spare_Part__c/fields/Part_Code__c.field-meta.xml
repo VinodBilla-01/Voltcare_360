@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Part_Code__c</fullName>
+    <caseSensitive>false</caseSensitive>
+    <description>Unique SKU / Part Code used for upsert operations.</description>
+    <externalId>true</externalId>
+    <inlineHelpText>Enter the unique Part Code (e.g., SP-001).</inlineHelpText>
+    <label>Part Code</label>
+    <length>40</length>
+    <required>true</required>
+    <type>Text</type>
+    <unique>true</unique>
+</CustomField>

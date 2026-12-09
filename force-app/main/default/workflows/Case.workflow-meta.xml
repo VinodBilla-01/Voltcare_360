@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workflow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <alerts>
+        <fullName>Goodwill_Rejection_Email_Alert</fullName>
+        <description>Emails the Case submitter when Goodwill approval is rejected.</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/SupportCaseResponse</template>
+    </alerts>
+    <fieldUpdates>
+        <fullName>Set_Goodwill_Approved_True</fullName>
+        <field>Goodwill_Approved__c</field>
+        <literalValue>1</literalValue>
+        <name>Set Goodwill Approved True</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Set_Billable_False</fullName>
+        <field>Billable__c</field>
+        <literalValue>0</literalValue>
+        <name>Set Billable False</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+</Workflow>

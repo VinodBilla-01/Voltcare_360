@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Service_Center__c</fullName>
+    <description>Parent Service Center where the technician is stationed.</description>
+    <inlineHelpText>Select the Service Center this technician belongs to.</inlineHelpText>
+    <label>Service Center</label>
+    <referenceTo>Service_Center__c</referenceTo>
+    <relationshipLabel>Technicians</relationshipLabel>
+    <relationshipName>Technicians</relationshipName>
+    <relationshipOrder>0</relationshipOrder>
+    <reparentableMasterDetail>true</reparentableMasterDetail>
+    <type>MasterDetail</type>
+    <writeRequiresMasterRead>false</writeRequiresMasterRead>
+</CustomField>

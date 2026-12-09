@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSetGroup xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Bundles Case Management and Service Manager permission sets for Center Managers.</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Center Manager</label>
+    <permissionSets>Case_Management</permissionSets>
+    <permissionSets>Service_Manager</permissionSets>
+    <status>Updated</status>
+</PermissionSetGroup>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Visit_Notes__c</fullName>
+    <description>Detailed technician diagnostic and repair notes recorded during/after visit.</description>
+    <inlineHelpText>Enter technician notes from the service visit.</inlineHelpText>
+    <label>Visit Notes</label>
+    <length>32768</length>
+    <type>LongTextArea</type>
+    <visibleLines>4</visibleLines>
+</CustomField>

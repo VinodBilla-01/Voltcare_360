@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReportType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <baseObject>Case</baseObject>
+    <category>cases</category>
+    <deployed>true</deployed>
+    <description>Cases with Service Visits with Part Usage for VoltCare 360 operational and executive reporting.</description>
+    <join>
+        <outerJoin>false</outerJoin>
+        <relationship>Service_Visits__r</relationship>
+        <join>
+            <outerJoin>true</outerJoin>
+            <relationship>Part_Usages__r</relationship>
+        </join>
+    </join>
+    <label>Cases with Service Visits with Part Usage</label>
+    <sections>
+        <columns><checkedByDefault>true</checkedByDefault><field>CaseNumber</field><table>Case</table></columns>
+        <columns><checkedByDefault>true</checkedByDefault><field>Subject</field><table>Case</table></columns>
+        <columns><checkedByDefault>true</checkedByDefault><field>Status</field><table>Case</table></columns>
+        <columns><checkedByDefault>true</checkedByDefault><field>Priority</field><table>Case</table></columns>
+        <columns><checkedByDefault>true</checkedByDefault><field>IsClosed</field><table>Case</table></columns>
+        <columns><checkedByDefault>true</checkedByDefault><field>CreatedDate</field><table>Case</table></columns>
+        <columns><checkedByDefault>true</checkedByDefault><field>Service_Center__c</field><table>Case</table></columns>
+        <columns><checkedByDefault>true</checkedByDefault><field>Product_Category__c</field><table>Case</table></columns>
+        <columns><checkedByDefault>true</checkedByDefault><field>Case_Age_Days__c</field><table>Case</table></columns>
+        <masterLabel>Cases</masterLabel>
+    </sections>
+    <sections>
+        <columns><checkedByDefault>true</checkedByDefault><field>Name</field><table>Case.Service_Visits__r</table></columns>
+        <columns><checkedByDefault>true</checkedByDefault><field>Status__c</field><table>Case.Service_Visits__r</table></columns>
+        <columns><checkedByDefault>true</checkedByDefault><field>Technician__c</field><table>Case.Service_Visits__r</table></columns>
+        <columns><checkedByDefault>true</checkedByDefault><field>Scheduled_Date_Time__c</field><table>Case.Service_Visits__r</table></columns>
+        <columns><checkedByDefault>true</checkedByDefault><field>Service_Charge__c</field><table>Case.Service_Visits__r</table></columns>
+        <columns><checkedByDefault>true</checkedByDefault><field>Billing_Category__c</field><table>Case.Service_Visits__r</table></columns>
+        <masterLabel>Service Visits</masterLabel>
+    </sections>
+    <sections>
+        <columns><checkedByDefault>true</checkedByDefault><field>Name</field><table>Case.Service_Visits__r.Part_Usages__r</table></columns>
+        <columns><checkedByDefault>true</checkedByDefault><field>Spare_Part__c</field><table>Case.Service_Visits__r.Part_Usages__r</table></columns>
+        <columns><checkedByDefault>true</checkedByDefault><field>Quantity__c</field><table>Case.Service_Visits__r.Part_Usages__r</table></columns>
+        <columns><checkedByDefault>true</checkedByDefault><field>Unit_Price_At_Use__c</field><table>Case.Service_Visits__r.Part_Usages__r</table></columns>
+        <columns><checkedByDefault>true</checkedByDefault><field>Line_Total__c</field><table>Case.Service_Visits__r.Part_Usages__r</table></columns>
+        <masterLabel>Part Usage</masterLabel>
+    </sections>
+</ReportType>

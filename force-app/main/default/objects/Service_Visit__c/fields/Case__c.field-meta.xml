@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Case__c</fullName>
+    <deleteConstraint>Restrict</deleteConstraint>
+    <description>Parent Case for this service visit. Deletion of Case with visits is restricted.</description>
+    <inlineHelpText>Select the Case associated with this service visit.</inlineHelpText>
+    <label>Case</label>
+    <referenceTo>Case</referenceTo>
+    <relationshipLabel>Service Visits</relationshipLabel>
+    <relationshipName>Service_Visits</relationshipName>
+    <required>true</required>
+    <type>Lookup</type>
+</CustomField>

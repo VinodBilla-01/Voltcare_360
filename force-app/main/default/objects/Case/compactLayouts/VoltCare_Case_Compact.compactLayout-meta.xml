@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VoltCare_Case_Compact</fullName>
+    <fields>CaseNumber</fields>
+    <fields>Priority</fields>
+    <fields>AssetId</fields>
+    <fields>Case_Age_Days__c</fields>
+    <label>VoltCare Case Compact</label>
+</CompactLayout>

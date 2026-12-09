@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Billing_Category__c</fullName>
+    <formula>IF(BLANKVALUE(Service_Charge__c, 0) &gt; 0, 'Billable', 'Warranty / AMC')</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Billing Category</label>
+    <required>false</required>
+    <type>Text</type>
+</CustomField>

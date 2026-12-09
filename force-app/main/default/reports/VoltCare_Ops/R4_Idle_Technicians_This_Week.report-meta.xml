@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns><field>Technician__c$Name</field></columns>
+    <columns><field>Technician__c$Employee_ID__c</field></columns>
+    <columns><field>Technician__c$Status__c</field></columns>
+    <columns><field>Technician__c$Skills__c</field></columns>
+    <crossFilters>
+        <criteriaItems>
+            <column>Scheduled_Date_Time__c</column>
+            <isUnlocked>false</isUnlocked>
+            <operator>equals</operator>
+            <value>THIS_WEEK</value>
+        </criteriaItems>
+        <operation>without</operation>
+        <primaryTableColumn>Technician__c$Name</primaryTableColumn>
+        <relatedTable>Service_Visit__c</relatedTable>
+        <relatedTableJoinColumn>Technician__c</relatedTableJoinColumn>
+    </crossFilters>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>Technician__c$Service_Center__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>R4 Idle Technicians This Week</name>
+    <params><name>co</name><value>1</value></params>
+    <reportType>Technicians_with_or_without_Service_Visits__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+</Report>

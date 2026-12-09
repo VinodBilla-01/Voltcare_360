@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_Service_Charge__c</fullName>
+    <defaultValue>0</defaultValue>
+    <description>Total service and parts charges rolled up to the Case by Service Visit flow (US-12).</description>
+    <inlineHelpText>Maintained automatically by flow with cumulative visit charges.</inlineHelpText>
+    <label>Total Service Charge</label>
+    <precision>12</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <type>Currency</type>
+</CustomField>

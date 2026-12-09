@@ -1,0 +1,224 @@
+<template>
+    <lightning-card title="VoltCare 360 — Technician Workload Board" icon-name="standard:service_resource">
+        <div slot="actions">
+            <lightning-button
+                label="Refresh Board"
+                icon-name="utility:refresh"
+                onclick={handleRefresh}
+                disabled={isLoading}>
+            </lightning-button>
+        </div>
+
+        <div class="slds-p-around_medium board-container">
+            <template lwc:if={isLoading}>
+                <div class="spinner-wrapper">
+                    <lightning-spinner alternative-text="Loading technician workload..." size="medium"></lightning-spinner>
+                </div>
+            </template>
+
+            <template lwc:if={errorMessage}>
+                <div class="slds-notify slds-notify_alert slds-alert_error slds-m-bottom_medium" role="alert">
+                    <span class="slds-assistive-text">error</span>
+                    <h2>{errorMessage}</h2>
+                </div>
+            </template>
+
+            <div class="slds-grid slds-wrap slds-gutters_small slds-m-bottom_medium">
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-4">
+                    <div class="kpi-box">
+                        <span class="kpi-label">Total Technicians</span>
+                        <span class="kpi-value">{totalTechniciansCount}</span>
+                    </div>
+                </div>
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-4">
+                    <div class="kpi-box kpi-available">
+                        <span class="kpi-label">Available Now</span>
+                        <span class="kpi-value">{availableTechniciansCount}</span>
+                    </div>
+                </div>
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-4">
+                    <div class="kpi-box kpi-open">
+                        <span class="kpi-label">Open Service Visits</span>
+                        <span class="kpi-value">{totalOpenVisitsCount}</span>
+                    </div>
+                </div>
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-4">
+                    <div class="kpi-box kpi-unassigned">
+                        <span class="kpi-label">Unassigned Queue</span>
+                        <span class="kpi-value">{unassignedVisitsCount}</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="filter-panel slds-p-around_small slds-m-bottom_medium">
+                <div class="slds-grid slds-wrap slds-gutters_small">
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_3-of-12">
+                        <lightning-input
+                            type="search"
+                            label="Search Technician / ID"
+                            placeholder="Name or EMP-ID..."
+                            value={searchTerm}
+                            onchange={handleSearchChange}>
+                        </lightning-input>
+                    </div>
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_3-of-12">
+                        <lightning-combobox
+                            label="Service Center"
+                            value={selectedCenter}
+                            options={centerFilterOptions}
+                            onchange={handleCenterChange}>
+                        </lightning-combobox>
+                    </div>
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_3-of-12">
+                        <lightning-combobox
+                            label="Skill"
+                            value={selectedSkill}
+                            options={skillFilterOptions}
+                            onchange={handleSkillChange}>
+                        </lightning-combobox>
+                    </div>
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_2-of-12">
+                        <lightning-combobox
+                            label="Availability"
+                            value={selectedStatus}
+                            options={statusFilterOptions}
+                            onchange={handleStatusChange}>
+                        </lightning-combobox>
+                    </div>
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-12 slds-align-bottom">
+                        <lightning-button
+                            label="Clear"
+                            variant="neutral"
+                            onclick={handleClearFilters}>
+                        </lightning-button>
+                    </div>
+                </div>
+            </div>
+
+            <template lwc:if={hasUnassignedVisits}>
+                <div class="unassigned-section slds-p-around_small slds-m-bottom_medium">
+                    <h3 class="slds-text-heading_small slds-m-bottom_x-small">
+                        Unassigned Service Visits ({unassignedVisitsCount})
+                    </h3>
+                    <div class="slds-grid slds-wrap slds-gutters_small">
+                        <template for:each={unassignedVisits} for:item="visit">
+                            <div key={visit.id} class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2 slds-large-size_1-of-3 slds-m-bottom_x-small">
+                                <div class="visit-card unassigned-card slds-p-around_small">
+                                    <div class="slds-grid slds-grid_align-spread">
+                                        <strong>{visit.name}</strong>
+                                        <span class="badge badge-warning">{visit.productCategory}</span>
+                                    </div>
+                                    <p class="slds-text-body_small slds-m-top_xx-small">
+                                        Case {visit.caseNumber}: {visit.subject}
+                                    </p>
+                                    <p class="slds-text-color_weak slds-text-body_small">
+                                        Center: {visit.serviceCenterName}
+                                    </p>
+                                    <div class="slds-grid slds-gutters_xx-small slds-m-top_x-small">
+                                        <div class="slds-col slds-size_8-of-12">
+                                            <lightning-combobox
+                                                variant="label-hidden"
+                                                placeholder="Assign technician..."
+                                                data-visit-id={visit.id}
+                                                options={technicianDropdownOptions}
+                                                onchange={handleTechSelection}>
+                                            </lightning-combobox>
+                                        </div>
+                                        <div class="slds-col slds-size_4-of-12">
+                                            <lightning-button
+                                                label="Assign"
+                                                variant="brand"
+                                                data-visit-id={visit.id}
+                                                onclick={handleReassignClick}>
+                                            </lightning-button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </template>
+                    </div>
+                </div>
+            </template>
+
+            <template lwc:if={hasFilteredTechnicians}>
+                <div class="slds-grid slds-wrap slds-gutters_medium">
+                    <template for:each={filteredTechnicians} for:item="tech">
+                        <div key={tech.id} class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2 slds-large-size_1-of-3 slds-m-bottom_medium">
+                            <div class="tech-card slds-p-around_medium">
+                                <div class="slds-grid slds-grid_align-spread slds-grid_vertical-align-center">
+                                    <div>
+                                        <h3 class="slds-text-heading_small">{tech.name}</h3>
+                                        <p class="slds-text-body_small slds-text-color_weak">
+                                            {tech.employeeId} • {tech.serviceCenterName}
+                                        </p>
+                                    </div>
+                                    <span class={tech.statusBadgeClass}>{tech.status}</span>
+                                </div>
+
+                                <div class="slds-m-top_x-small">
+                                    <template for:each={tech.skillList} for:item="skill">
+                                        <span key={skill} class="skill-pill">{skill}</span>
+                                    </template>
+                                </div>
+
+                                <div class="workload-header slds-grid slds-grid_align-spread slds-m-top_small">
+                                    <span class="slds-text-body_small">Open Workload</span>
+                                    <strong>{tech.openVisitCount} active visit(s)</strong>
+                                </div>
+
+                                <div class="slds-m-top_x-small">
+                                    <template lwc:if={tech.hasOpenVisits}>
+                                        <template for:each={tech.openVisits} for:item="visit">
+                                            <div key={visit.id} class="visit-card slds-p-around_x-small slds-m-top_x-small">
+                                                <div class="slds-grid slds-grid_align-spread">
+                                                    <span class="slds-text-title_bold">{visit.name} ({visit.status})</span>
+                                                    <span class="slds-text-body_small slds-text-color_weak">{visit.productCategory}</span>
+                                                </div>
+                                                <p class="slds-text-body_small slds-truncate" title={visit.subject}>
+                                                    Case {visit.caseNumber}: {visit.subject}
+                                                </p>
+                                                <div class="slds-grid slds-gutters_xx-small slds-m-top_xx-small">
+                                                    <div class="slds-col slds-size_8-of-12">
+                                                        <lightning-combobox
+                                                            variant="label-hidden"
+                                                            placeholder="Reassign to..."
+                                                            data-visit-id={visit.id}
+                                                            options={technicianDropdownOptions}
+                                                            onchange={handleTechSelection}>
+                                                        </lightning-combobox>
+                                                    </div>
+                                                    <div class="slds-col slds-size_4-of-12">
+                                                        <lightning-button
+                                                            label="Move"
+                                                            variant="neutral"
+                                                            data-visit-id={visit.id}
+                                                            onclick={handleReassignClick}>
+                                                        </lightning-button>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </template>
+                                    </template>
+                                    <template lwc:else>
+                                        <p class="slds-text-body_small slds-text-color_weak slds-m-top_x-small">
+                                            No open service visits assigned.
+                                        </p>
+                                    </template>
+                                </div>
+                            </div>
+                        </div>
+                    </template>
+                </div>
+            </template>
+
+            <template lwc:else>
+                <div class="empty-state slds-p-around_large slds-text-align_center">
+                    <p class="slds-text-heading_small">No technicians match the active filters.</p>
+                    <p class="slds-text-body_small slds-text-color_weak slds-m-top_xx-small">
+                        Adjust your Service Center, Skill, or Availability filters to view technicians.
+                    </p>
+                </div>
+            </template>
+        </div>
+    </lightning-card>
+</template>

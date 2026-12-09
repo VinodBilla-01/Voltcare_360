@@ -1,0 +1,113 @@
+.board-container {
+    position: relative;
+    min-height: 240px;
+}
+
+.spinner-wrapper {
+    position: relative;
+    height: 80px;
+}
+
+.kpi-box {
+    background: #f3f3f3;
+    border-left: 4px solid #0176d3;
+    border-radius: 6px;
+    padding: 12px 16px;
+    display: flex;
+    flex-direction: column;
+}
+
+.kpi-available {
+    border-left-color: #2e844a;
+}
+
+.kpi-open {
+    border-left-color: #fe9339;
+}
+
+.kpi-unassigned {
+    border-left-color: #ea001e;
+}
+
+.kpi-label {
+    font-size: 0.75rem;
+    color: #444444;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.kpi-value {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #181818;
+}
+
+.filter-panel {
+    background: #fafaf9;
+    border: 1px solid #e5e5e5;
+    border-radius: 6px;
+}
+
+.unassigned-section {
+    background: #fff8f3;
+    border: 1px solid #f7c6a3;
+    border-radius: 6px;
+}
+
+.tech-card {
+    background: #ffffff;
+    border: 1px solid #d8dde6;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    height: 100%;
+}
+
+.visit-card {
+    background: #f8f9fb;
+    border: 1px solid #e0e5ee;
+    border-radius: 6px;
+}
+
+.unassigned-card {
+    background: #ffffff;
+    border-left: 3px solid #ea001e;
+}
+
+.badge {
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.badge-success {
+    background: #defbe6;
+    color: #198038;
+}
+
+.badge-muted {
+    background: #ecebea;
+    color: #514f4d;
+}
+
+.badge-warning {
+    background: #fff1e5;
+    color: #a84300;
+}
+
+.skill-pill {
+    display: inline-block;
+    background: #eef4ff;
+    color: #014486;
+    border-radius: 4px;
+    padding: 2px 6px;
+    font-size: 0.72rem;
+    margin-right: 4px;
+    margin-bottom: 4px;
+}
+
+.empty-state {
+    background: #fafaf9;
+    border: 1px dashed #c9c9c9;
+    border-radius: 8px;
+}

@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+  <deploymentStatus>Deployed</deploymentStatus>
+  <description>Junction object linking Service Visits (primary master) to Spare Parts (secondary master) with historical unit price stamping.</description>
+  <enableReports>true</enableReports>
+  <label>Part Usage</label>
+  <nameField>
+    <displayFormat>PU-{00000}</displayFormat>
+    <label>Part Usage Number</label>
+    <type>AutoNumber</type>
+  </nameField>
+  <pluralLabel>Part Usages</pluralLabel>
+  <sharingModel>ControlledByParent</sharingModel>
+</CustomObject>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Employee_ID__c</fullName>
+    <caseSensitive>false</caseSensitive>
+    <description>Unique external employee identifier for the technician.</description>
+    <externalId>true</externalId>
+    <inlineHelpText>Enter the unique HR Employee ID.</inlineHelpText>
+    <label>Employee ID</label>
+    <length>30</length>
+    <required>true</required>
+    <type>Text</type>
+    <unique>true</unique>
+</CustomField>

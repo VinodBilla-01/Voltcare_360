@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Repair</fullName>
+    <active>true</active>
+    <businessProcess>Repair Process</businessProcess>
+    <compactLayoutAssignment>VoltCare_Case_Compact</compactLayoutAssignment>
+    <description>Repair case record type for VoltCare 360.</description>
+    <label>Repair</label>
+</RecordType>

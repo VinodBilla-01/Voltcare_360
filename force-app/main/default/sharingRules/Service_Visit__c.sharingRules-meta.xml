@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SharingRules xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sharingOwnerRules>
+        <fullName>Telangana_Tech_Visits_to_Karnataka_Mgr</fullName>
+        <accessLevel>Edit</accessLevel>
+        <description>Overflow support sharing Telangana Technician visits with Karnataka Center Manager.</description>
+        <label>Telangana Tech Visits to Karnataka Mgr</label>
+        <sharedTo>
+            <role>Karnataka_Center_Manager</role>
+        </sharedTo>
+        <sharedFrom>
+            <role>Telangana_Technician</role>
+        </sharedFrom>
+    </sharingOwnerRules>
+</SharingRules>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Preferred_Visit_Date__c</fullName>
+    <description>Customer requested date for technician visit.</description>
+    <inlineHelpText>Select the customer preferred date for technician visit.</inlineHelpText>
+    <label>Preferred Visit Date</label>
+    <required>false</required>
+    <type>Date</type>
+</CustomField>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssignmentRules xmlns="http://soap.sforce.com/2006/04/metadata">
+    <assignmentRule>
+        <fullName>VoltCare Service Center Routing</fullName>
+        <active>true</active>
+        <ruleEntry>
+            <assignedTo>Telangana_Service_Queue</assignedTo>
+            <assignedToType>Queue</assignedToType>
+            <criteriaItems><field>Account.BillingState</field><operation>equals</operation><value>Telangana</value></criteriaItems>
+        </ruleEntry>
+        <ruleEntry>
+            <assignedTo>Karnataka_Service_Queue</assignedTo>
+            <assignedToType>Queue</assignedToType>
+            <criteriaItems><field>Account.BillingState</field><operation>equals</operation><value>Karnataka</value></criteriaItems>
+        </ruleEntry>
+        <ruleEntry>
+            <assignedTo>Tamil_Nadu_Service_Queue</assignedTo>
+            <assignedToType>Queue</assignedToType>
+            <criteriaItems><field>Account.BillingState</field><operation>equals</operation><value>Tamil Nadu</value></criteriaItems>
+        </ruleEntry>
+        <ruleEntry>
+            <assignedTo>California_Service_Queue</assignedTo>
+            <assignedToType>Queue</assignedToType>
+            <criteriaItems><field>Account.BillingState</field><operation>equals</operation><value>California</value></criteriaItems>
+        </ruleEntry>
+        <ruleEntry>
+            <assignedTo>Texas_Service_Queue</assignedTo>
+            <assignedToType>Queue</assignedToType>
+            <criteriaItems><field>Account.BillingState</field><operation>equals</operation><value>Texas</value></criteriaItems>
+        </ruleEntry>
+    </assignmentRule>
+</AssignmentRules>

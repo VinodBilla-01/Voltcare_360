@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns><field>Case.Service_Visits__r.Part_Usages__r$Name</field></columns>
+    <columns><field>Case.Service_Visits__r.Part_Usages__r$Spare_Part__c</field></columns>
+    <columns><aggregateTypes>Sum</aggregateTypes><field>Case.Service_Visits__r.Part_Usages__r$Quantity__c</field></columns>
+    <columns><aggregateTypes>Sum</aggregateTypes><field>Case.Service_Visits__r.Part_Usages__r$Line_Total__c</field></columns>
+    <format>Matrix</format>
+    <groupingsAcross>
+        <dateGranularity>Month</dateGranularity>
+        <field>Case.Service_Visits__r$Scheduled_Date_Time__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsAcross>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>Case$Product_Category__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>R3 Parts Consumption by Month &amp; Category</name>
+    <params><name>co</name><value>1</value></params>
+    <reportType>Cases_with_Service_Visits_with_Part_Usage__c</reportType>
+    <scope>organization</scope>
+    <showDetails>false</showDetails>
+    <timeFrameFilter>
+        <dateColumn>Case$CreatedDate</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

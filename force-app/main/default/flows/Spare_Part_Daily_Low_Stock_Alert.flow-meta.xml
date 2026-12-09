@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>62.0</apiVersion>
+    <decisions>
+        <name>Check_Existing_Open_Task</name>
+        <label>Check Existing Open Task</label>
+        <locationX>182</locationX>
+        <locationY>360</locationY>
+        <defaultConnectorLabel>Task Already Exists</defaultConnectorLabel>
+        <rules>
+            <name>No_Open_Task</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>Get_Open_Restock_Task</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Create_Low_Stock_Task</targetReference>
+            </connector>
+            <label>No Open Task</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Check_Stock_At_Or_Below_Reorder</name>
+        <label>Check Stock At Or Below Reorder</label>
+        <locationX>336</locationX>
+        <locationY>144</locationY>
+        <defaultConnectorLabel>Stock Healthy</defaultConnectorLabel>
+        <rules>
+            <name>Low_Stock_Detected</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Stock_Quantity__c</leftValueReference>
+                <operator>LessThanOrEqualTo</operator>
+                <rightValue>
+                    <elementReference>$Record.Reorder_Level__c</elementReference>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Get_Open_Restock_Task</targetReference>
+            </connector>
+            <label>Low Stock Detected</label>
+        </rules>
+    </decisions>
+    <description>Daily 07:00 IST check creating at most one open restock Task per low-stock Spare Part.</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>Task_Subject_Formula</name>
+        <dataType>String</dataType>
+        <expression>"Reorder Low Stock Spare Part: " &amp; {!$Record.Name}</expression>
+    </formulas>
+    <interviewLabel>Spare Part Daily Low Stock Alert {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Spare Part Daily Low Stock Alert</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordCreates>
+        <name>Create_Low_Stock_Task</name>
+        <label>Create Low Stock Task</label>
+        <locationX>50</locationX>
+        <locationY>468</locationY>
+        <inputAssignments>
+            <field>ActivityDate</field>
+            <value>
+                <elementReference>$Flow.CurrentDate</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Priority</field>
+            <value>
+                <stringValue>High</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Status</field>
+            <value>
+                <stringValue>Not Started</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Subject</field>
+            <value>
+                <elementReference>Task_Subject_Formula</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>WhatId</field>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <object>Task</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordCreates>
+    <recordLookups>
+        <name>Get_Open_Restock_Task</name>
+        <label>Get Open Restock Task</label>
+        <locationX>182</locationX>
+        <locationY>252</locationY>
+        <assignNullValuesIfNoRecordsFound>true</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Check_Existing_Open_Task</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>WhatId</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>IsClosed</field>
+            <operator>EqualTo</operator>
+            <value>
+                <booleanValue>false</booleanValue>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>Task</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <start>
+        <locationX>210</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Check_Stock_At_Or_Below_Reorder</targetReference>
+        </connector>
+        <object>Spare_Part__c</object>
+        <schedule>
+            <frequency>Daily</frequency>
+            <startDate>2026-12-09</startDate>
+            <startTime>01:30:00.000Z</startTime>
+        </schedule>
+        <triggerType>Scheduled</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

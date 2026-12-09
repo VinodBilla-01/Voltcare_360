@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionCalls>
+        <name>Notify_Admin_On_Fault</name>
+        <label>Notify Admin On Fault</label>
+        <locationX>440</locationX>
+        <locationY>455</locationY>
+        <actionName>emailSimple</actionName>
+        <actionType>emailSimple</actionType>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>emailAddresses</name>
+            <value>
+                <elementReference>$User.Email</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailSubject</name>
+            <value>
+                <stringValue>VoltCare 360 Flow Fault: Case After Create</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailBody</name>
+            <value>
+                <elementReference>$Flow.FaultMessage</elementReference>
+            </value>
+        </inputParameters>
+    </actionCalls>
+    <actionCalls>
+        <name>Send_Customer_Case_Confirmation</name>
+        <label>Send Customer Case Confirmation</label>
+        <locationX>50</locationX>
+        <locationY>455</locationY>
+        <actionName>emailSimple</actionName>
+        <actionType>emailSimple</actionType>
+        <connector>
+            <targetReference>Check_Preferred_Visit_Date</targetReference>
+        </connector>
+        <faultConnector>
+            <targetReference>Notify_Admin_On_Fault</targetReference>
+        </faultConnector>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>emailAddresses</name>
+            <value>
+                <elementReference>$Record.ContactEmail</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailSubject</name>
+            <value>
+                <elementReference>Email_Subject</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailBody</name>
+            <value>
+                <elementReference>Email_Body</elementReference>
+            </value>
+        </inputParameters>
+    </actionCalls>
+    <apiVersion>62.0</apiVersion>
+    <decisions>
+        <name>Check_Contact_Email</name>
+        <label>Check Contact Email</label>
+        <locationX>182</locationX>
+        <locationY>335</locationY>
+        <defaultConnector>
+            <targetReference>Check_Preferred_Visit_Date</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>No Email</defaultConnectorLabel>
+        <rules>
+            <name>Has_Contact_Email</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.ContactEmail</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Send_Customer_Case_Confirmation</targetReference>
+            </connector>
+            <label>Has Contact Email</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Check_Preferred_Visit_Date</name>
+        <label>Check Preferred Visit Date</label>
+        <locationX>182</locationX>
+        <locationY>671</locationY>
+        <defaultConnectorLabel>No Visit Date</defaultConnectorLabel>
+        <rules>
+            <name>Has_Preferred_Visit_Date</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Preferred_Visit_Date__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Create_Scheduled_Service_Visit</targetReference>
+            </connector>
+            <label>Has Preferred Visit Date</label>
+        </rules>
+    </decisions>
+    <description>Emails the customer the Case Number and creates a Scheduled Service Visit if Preferred Visit Date is filled.</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>Email_Body</name>
+        <dataType>String</dataType>
+        <expression>"Hello, your VoltCare 360 service request has been logged. Reference Case Number: " &amp; {!$Record.CaseNumber}</expression>
+    </formulas>
+    <formulas>
+        <name>Email_Subject</name>
+        <dataType>String</dataType>
+        <expression>"VoltCare 360 Service Request Confirmation - Case #" &amp; {!$Record.CaseNumber}</expression>
+    </formulas>
+    <formulas>
+        <name>Scheduled_DateTime_Formula</name>
+        <dataType>DateTime</dataType>
+        <expression>DATETIMEVALUE(TEXT({!$Record.Preferred_Visit_Date__c}) &amp; " 10:00:00")</expression>
+    </formulas>
+    <interviewLabel>Case After Create Email And Visit {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Case After Create Email And Visit</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordCreates>
+        <name>Create_Scheduled_Service_Visit</name>
+        <label>Create Scheduled Service Visit</label>
+        <locationX>50</locationX>
+        <locationY>791</locationY>
+        <faultConnector>
+            <targetReference>Notify_Admin_On_Fault</targetReference>
+        </faultConnector>
+        <inputAssignments>
+            <field>Case__c</field>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Scheduled_Date_Time__c</field>
+            <value>
+                <elementReference>Scheduled_DateTime_Formula</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Status__c</field>
+            <value>
+                <stringValue>Scheduled</stringValue>
+            </value>
+        </inputAssignments>
+        <object>Service_Visit__c</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordCreates>
+    <start>
+        <locationX>56</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Check_Contact_Email</targetReference>
+        </connector>
+        <object>Case</object>
+        <recordTriggerType>Create</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

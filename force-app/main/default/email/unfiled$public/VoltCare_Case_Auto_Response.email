@@ -1,0 +1,8 @@
+Dear {!Case.SuppliedName},
+
+Thank you for contacting VoltCare Appliances. Your service request has been logged under Case Number {!Case.CaseNumber}.
+
+Our regional service center team will review your request and schedule a technician visit shortly.
+
+Regards,
+VoltCare 360 Customer Support

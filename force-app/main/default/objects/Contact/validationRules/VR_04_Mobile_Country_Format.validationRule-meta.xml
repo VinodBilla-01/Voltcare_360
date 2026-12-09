@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_04_Mobile_Country_Format</fullName>
+    <active>true</active>
+    <description>Mobile must match Contact Mailing Country: 10 digits starting with 6-9 for India, 10 digits for United States.</description>
+    <errorConditionFormula>NOT($Permission.Bypass_Validation) &amp;&amp; NOT(ISBLANK(MobilePhone)) &amp;&amp; (
+    (MailingCountry = "India" &amp;&amp; NOT(REGEX(MobilePhone, "^[6-9][0-9]{9}$"))) ||
+    ((MailingCountry = "United States" || MailingCountry = "USA") &amp;&amp; NOT(REGEX(MobilePhone, "^[0-9]{10}$")))
+)</errorConditionFormula>
+    <errorDisplayField>MobilePhone</errorDisplayField>
+    <errorMessage>Mobile must be 10 digits starting with 6-9 for India, or 10 digits for the United States.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Under_Warranty__c</fullName>
+    <description>True when Warranty End Date is today or in the future; false when blank or expired.</description>
+    <formula>AND(NOT(ISBLANK(Warranty_End_Date__c)), Warranty_End_Date__c >= TODAY())</formula>
+    <inlineHelpText>Automatically checked if Warranty End Date is greater than or equal to today.</inlineHelpText>
+    <label>Under Warranty</label>
+    <type>Checkbox</type>
+</CustomField>

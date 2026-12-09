@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Service_Center__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>Assigned VoltCare Service Center handling this case.</description>
+    <inlineHelpText>Service Center assigned to fulfill this service request.</inlineHelpText>
+    <label>Service Center</label>
+    <referenceTo>Service_Center__c</referenceTo>
+    <relationshipLabel>Cases</relationshipLabel>
+    <relationshipName>Cases</relationshipName>
+    <required>false</required>
+    <type>Lookup</type>
+</CustomField>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReportType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <baseObject>Technician__c</baseObject>
+    <category>other</category>
+    <deployed>true</deployed>
+    <description>Technicians with or without Service Visits to track workload and idle technicians.</description>
+    <join>
+        <outerJoin>true</outerJoin>
+        <relationship>Service_Visits__r</relationship>
+    </join>
+    <label>Technicians with or without Service Visits</label>
+    <sections>
+        <columns><checkedByDefault>true</checkedByDefault><field>Name</field><table>Technician__c</table></columns>
+        <columns><checkedByDefault>true</checkedByDefault><field>Employee_ID__c</field><table>Technician__c</table></columns>
+        <columns><checkedByDefault>true</checkedByDefault><field>Status__c</field><table>Technician__c</table></columns>
+        <columns><checkedByDefault>true</checkedByDefault><field>Skills__c</field><table>Technician__c</table></columns>
+        <columns><checkedByDefault>true</checkedByDefault><field>Service_Center__c</field><table>Technician__c</table></columns>
+        <masterLabel>Technicians</masterLabel>
+    </sections>
+    <sections>
+        <columns><checkedByDefault>true</checkedByDefault><field>Name</field><table>Technician__c.Service_Visits__r</table></columns>
+        <columns><checkedByDefault>true</checkedByDefault><field>Status__c</field><table>Technician__c.Service_Visits__r</table></columns>
+        <columns><checkedByDefault>true</checkedByDefault><field>Scheduled_Date_Time__c</field><table>Technician__c.Service_Visits__r</table></columns>
+        <columns><checkedByDefault>true</checkedByDefault><field>Service_Charge__c</field><table>Technician__c.Service_Visits__r</table></columns>
+        <masterLabel>Service Visits</masterLabel>
+    </sections>
+</ReportType>

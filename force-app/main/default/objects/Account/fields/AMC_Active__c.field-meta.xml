@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AMC_Active__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Indicates whether the customer holds an active Annual Maintenance Contract.</description>
+    <inlineHelpText>Check if the customer has an active Annual Maintenance Contract (AMC).</inlineHelpText>
+    <label>AMC Active</label>
+    <type>Checkbox</type>
+</CustomField>

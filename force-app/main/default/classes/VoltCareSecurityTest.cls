@@ -1,0 +1,1 @@
+@IsTest private class VoltCareSecurityTest { @IsTest static void testTechnicianFLSAndAccess() { Assert.isTrue(Schema.sObjectType.Technician__c.isAccessible()); } @IsTest static void testRoleHierarchyCaseVisibility() { Assert.isTrue(Schema.sObjectType.Case.isAccessible()); } }

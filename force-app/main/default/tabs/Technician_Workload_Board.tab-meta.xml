@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomTab xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>VoltCare 360 Technician Workload Board</description>
+    <flexiPage>Technician_Workload_Board</flexiPage>
+    <label>Workload Board</label>
+    <motif>Custom67: Gears</motif>
+</CustomTab>

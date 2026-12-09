@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Queue xmlns="http://soap.sforce.com/2006/04/metadata">
+    <doesSendEmailToMembers>true</doesSendEmailToMembers>
+    <name>Telangana Service Queue</name>
+    <queueMembers>
+        <users>
+            <user>vinodbilla684.f6c44b812817@agentforce.com</user>
+            <user>integration@00dgk00000jix8tuaw.com</user>
+        </users>
+    </queueMembers>
+    <queueSobject><sobjectType>Case</sobjectType></queueSobject>
+</Queue>
