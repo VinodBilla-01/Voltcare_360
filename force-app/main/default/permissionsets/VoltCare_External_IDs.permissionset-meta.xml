@@ -1,13 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
-    <fieldPermissions><editable>true</editable><field>Account.AMC_Active__c</field><readable>true</readable></fieldPermissions>
-    <fieldPermissions><editable>true</editable><field>Account.Customer_External_ID__c</field><readable>true</readable></fieldPermissions>
-    <fieldPermissions><editable>true</editable><field>Contact.Contact_External_ID__c</field><readable>true</readable></fieldPermissions>
-    <fieldPermissions><editable>true</editable><field>Asset.Asset_External_ID__c</field><readable>true</readable></fieldPermissions>
-    <fieldPermissions><editable>true</editable><field>Asset.Product_Category__c</field><readable>true</readable></fieldPermissions>
-    <fieldPermissions><editable>true</editable><field>Asset.Purchase_Date__c</field><readable>true</readable></fieldPermissions>
-    <fieldPermissions><editable>true</editable><field>Asset.Under_Warranty__c</field><readable>true</readable></fieldPermissions>
-    <fieldPermissions><editable>true</editable><field>Asset.Warranty_End_Date__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Account.AMC_Active__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Account.Customer_External_ID__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Asset.Asset_External_ID__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Asset.Product_Category__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Asset.Purchase_Date__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>false</editable>
+        <field>Asset.Under_Warranty__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Asset.Warranty_End_Date__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Contact.Contact_External_ID__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
     <hasActivationRequired>false</hasActivationRequired>
     <label>VoltCare External IDs</label>
 </PermissionSet>

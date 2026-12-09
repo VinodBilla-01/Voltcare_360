@@ -1,0 +1,101 @@
+Customer_External_ID__c,Name,BillingCountry,BillingState,BillingCity,Phone,AMC_Active__c
+CUST-0001,"VoltCare Customer 1",India,Telangana,Hyderabad,9849010001,false
+CUST-0002,"VoltCare Customer 2",India,Karnataka,Bengaluru,9849010002,false
+CUST-0003,"VoltCare Customer 3",India,Tamil Nadu,Chennai,9849010003,false
+CUST-0004,"VoltCare Customer 4",United States,California,San Jose,9849010004,true
+CUST-0005,"VoltCare Customer 5",United States,Texas,Austin,9849010005,false
+CUST-0006,"VoltCare Customer 6",India,Telangana,Hyderabad,9849010006,false
+CUST-0007,"VoltCare Customer 7",India,Karnataka,Bengaluru,9849010007,false
+CUST-0008,"VoltCare Customer 8",India,Tamil Nadu,Chennai,9849010008,true
+CUST-0009,"VoltCare Customer 9",United States,California,San Jose,9849010009,false
+CUST-0010,"VoltCare Customer 10",United States,Texas,Austin,9849010010,false
+CUST-0011,"VoltCare Customer 11",India,Telangana,Hyderabad,9849010011,false
+CUST-0012,"VoltCare Customer 12",India,Karnataka,Bengaluru,9849010012,true
+CUST-0013,"VoltCare Customer 13",India,Tamil Nadu,Chennai,9849010013,false
+CUST-0014,"VoltCare Customer 14",United States,California,San Jose,9849010014,false
+CUST-0015,"VoltCare Customer 15",United States,Texas,Austin,9849010015,false
+CUST-0016,"VoltCare Customer 16",India,Telangana,Hyderabad,9849010016,true
+CUST-0017,"VoltCare Customer 17",India,Karnataka,Bengaluru,9849010017,false
+CUST-0018,"VoltCare Customer 18",India,Tamil Nadu,Chennai,9849010018,false
+CUST-0019,"VoltCare Customer 19",United States,California,San Jose,9849010019,false
+CUST-0020,"VoltCare Customer 20",United States,Texas,Austin,9849010020,true
+CUST-0021,"VoltCare Customer 21",India,Telangana,Hyderabad,9849010021,false
+CUST-0022,"VoltCare Customer 22",India,Karnataka,Bengaluru,9849010022,false
+CUST-0023,"VoltCare Customer 23",India,Tamil Nadu,Chennai,9849010023,false
+CUST-0024,"VoltCare Customer 24",United States,California,San Jose,9849010024,true
+CUST-0025,"VoltCare Customer 25",United States,Texas,Austin,9849010025,false
+CUST-0026,"VoltCare Customer 26",India,Telangana,Hyderabad,9849010026,false
+CUST-0027,"VoltCare Customer 27",India,Karnataka,Bengaluru,9849010027,false
+CUST-0028,"VoltCare Customer 28",India,Tamil Nadu,Chennai,9849010028,true
+CUST-0029,"VoltCare Customer 29",United States,California,San Jose,9849010029,false
+CUST-0030,"VoltCare Customer 30",United States,Texas,Austin,9849010030,false
+CUST-0031,"VoltCare Customer 31",India,Telangana,Hyderabad,9849010031,false
+CUST-0032,"VoltCare Customer 32",India,Karnataka,Bengaluru,9849010032,true
+CUST-0033,"VoltCare Customer 33",India,Tamil Nadu,Chennai,9849010033,false
+CUST-0034,"VoltCare Customer 34",United States,California,San Jose,9849010034,false
+CUST-0035,"VoltCare Customer 35",United States,Texas,Austin,9849010035,false
+CUST-0036,"VoltCare Customer 36",India,Telangana,Hyderabad,9849010036,true
+CUST-0037,"VoltCare Customer 37",India,Karnataka,Bengaluru,9849010037,false
+CUST-0038,"VoltCare Customer 38",India,Tamil Nadu,Chennai,9849010038,false
+CUST-0039,"VoltCare Customer 39",United States,California,San Jose,9849010039,false
+CUST-0040,"VoltCare Customer 40",United States,Texas,Austin,9849010040,true
+CUST-0041,"VoltCare Customer 41",India,Telangana,Hyderabad,9849010041,false
+CUST-0042,"VoltCare Customer 42",India,Karnataka,Bengaluru,9849010042,false
+CUST-0043,"VoltCare Customer 43",India,Tamil Nadu,Chennai,9849010043,false
+CUST-0044,"VoltCare Customer 44",United States,California,San Jose,9849010044,true
+CUST-0045,"VoltCare Customer 45",United States,Texas,Austin,9849010045,false
+CUST-0046,"VoltCare Customer 46",India,Telangana,Hyderabad,9849010046,false
+CUST-0047,"VoltCare Customer 47",India,Karnataka,Bengaluru,9849010047,false
+CUST-0048,"VoltCare Customer 48",India,Tamil Nadu,Chennai,9849010048,true
+CUST-0049,"VoltCare Customer 49",United States,California,San Jose,9849010049,false
+CUST-0050,"VoltCare Customer 50",United States,Texas,Austin,9849010050,false
+CUST-0051,"VoltCare Customer 51",India,Telangana,Hyderabad,9849010051,false
+CUST-0052,"VoltCare Customer 52",India,Karnataka,Bengaluru,9849010052,true
+CUST-0053,"VoltCare Customer 53",India,Tamil Nadu,Chennai,9849010053,false
+CUST-0054,"VoltCare Customer 54",United States,California,San Jose,9849010054,false
+CUST-0055,"VoltCare Customer 55",United States,Texas,Austin,9849010055,false
+CUST-0056,"VoltCare Customer 56",India,Telangana,Hyderabad,9849010056,true
+CUST-0057,"VoltCare Customer 57",India,Karnataka,Bengaluru,9849010057,false
+CUST-0058,"VoltCare Customer 58",India,Tamil Nadu,Chennai,9849010058,false
+CUST-0059,"VoltCare Customer 59",United States,California,San Jose,9849010059,false
+CUST-0060,"VoltCare Customer 60",United States,Texas,Austin,9849010060,true
+CUST-0061,"VoltCare Customer 61",India,Telangana,Hyderabad,9849010061,false
+CUST-0062,"VoltCare Customer 62",India,Karnataka,Bengaluru,9849010062,false
+CUST-0063,"VoltCare Customer 63",India,Tamil Nadu,Chennai,9849010063,false
+CUST-0064,"VoltCare Customer 64",United States,California,San Jose,9849010064,true
+CUST-0065,"VoltCare Customer 65",United States,Texas,Austin,9849010065,false
+CUST-0066,"VoltCare Customer 66",India,Telangana,Hyderabad,9849010066,false
+CUST-0067,"VoltCare Customer 67",India,Karnataka,Bengaluru,9849010067,false
+CUST-0068,"VoltCare Customer 68",India,Tamil Nadu,Chennai,9849010068,true
+CUST-0069,"VoltCare Customer 69",United States,California,San Jose,9849010069,false
+CUST-0070,"VoltCare Customer 70",United States,Texas,Austin,9849010070,false
+CUST-0071,"VoltCare Customer 71",India,Telangana,Hyderabad,9849010071,false
+CUST-0072,"VoltCare Customer 72",India,Karnataka,Bengaluru,9849010072,true
+CUST-0073,"VoltCare Customer 73",India,Tamil Nadu,Chennai,9849010073,false
+CUST-0074,"VoltCare Customer 74",United States,California,San Jose,9849010074,false
+CUST-0075,"VoltCare Customer 75",United States,Texas,Austin,9849010075,false
+CUST-0076,"VoltCare Customer 76",India,Telangana,Hyderabad,9849010076,true
+CUST-0077,"VoltCare Customer 77",India,Karnataka,Bengaluru,9849010077,false
+CUST-0078,"VoltCare Customer 78",India,Tamil Nadu,Chennai,9849010078,false
+CUST-0079,"VoltCare Customer 79",United States,California,San Jose,9849010079,false
+CUST-0080,"VoltCare Customer 80",United States,Texas,Austin,9849010080,true
+CUST-0081,"VoltCare Customer 81",India,Telangana,Hyderabad,9849010081,false
+CUST-0082,"VoltCare Customer 82",India,Karnataka,Bengaluru,9849010082,false
+CUST-0083,"VoltCare Customer 83",India,Tamil Nadu,Chennai,9849010083,false
+CUST-0084,"VoltCare Customer 84",United States,California,San Jose,9849010084,true
+CUST-0085,"VoltCare Customer 85",United States,Texas,Austin,9849010085,false
+CUST-0086,"VoltCare Customer 86",India,Telangana,Hyderabad,9849010086,false
+CUST-0087,"VoltCare Customer 87",India,Karnataka,Bengaluru,9849010087,false
+CUST-0088,"VoltCare Customer 88",India,Tamil Nadu,Chennai,9849010088,true
+CUST-0089,"VoltCare Customer 89",United States,California,San Jose,9849010089,false
+CUST-0090,"VoltCare Customer 90",United States,Texas,Austin,9849010090,false
+CUST-0091,"VoltCare Customer 91",India,Telangana,Hyderabad,9849010091,false
+CUST-0092,"VoltCare Customer 92",India,Karnataka,Bengaluru,9849010092,true
+CUST-0093,"VoltCare Customer 93",India,Tamil Nadu,Chennai,9849010093,false
+CUST-0094,"VoltCare Customer 94",United States,California,San Jose,9849010094,false
+CUST-0095,"VoltCare Customer 95",United States,Texas,Austin,9849010095,false
+CUST-0096,"VoltCare Customer 96",India,Telangana,Hyderabad,9849010096,true
+CUST-0097,"VoltCare Customer 97",India,Karnataka,Bengaluru,9849010097,false
+CUST-0098,"VoltCare Customer 98",India,Tamil Nadu,Chennai,9849010098,false
+CUST-0099,"VoltCare Customer 99",United States,California,San Jose,9849010099,false
+CUST-0100,"VoltCare Customer 100",United States,Texas,Austin,9849010100,true

@@ -1,0 +1,51 @@
+Part_Code__c,Name,Category__c,Unit_Price__c,Stock_Quantity__c,Reorder_Level__c
+SP-001,"AC Compressor Unit #1",AC,620,16,5
+SP-002,"Washing Machine Cooling Coil #2",Washing Machine,740,17,5
+SP-003,"Refrigerator Thermostat Sensor #3",Refrigerator,860,18,5
+SP-004,"AC Drain Pump #4",AC,980,19,5
+SP-005,"Washing Machine Inverter PCB #5",Washing Machine,1100,20,5
+SP-006,"Refrigerator Fan Motor #6",Refrigerator,1220,21,5
+SP-007,"AC Door Gasket #7",AC,1340,22,5
+SP-008,"Washing Machine Capacitor 45uF #8",Washing Machine,1460,23,5
+SP-009,"Refrigerator Water Inlet Valve #9",Refrigerator,1580,24,5
+SP-010,"AC Evaporator Fan #10",AC,1700,25,5
+SP-011,"Washing Machine Compressor Unit #11",Washing Machine,1820,26,5
+SP-012,"Refrigerator Cooling Coil #12",Refrigerator,1940,27,5
+SP-013,"AC Thermostat Sensor #13",AC,2060,28,5
+SP-014,"Washing Machine Drain Pump #14",Washing Machine,2180,29,5
+SP-015,"Refrigerator Inverter PCB #15",Refrigerator,2300,30,5
+SP-016,"AC Fan Motor #16",AC,2420,31,5
+SP-017,"Washing Machine Door Gasket #17",Washing Machine,2540,32,5
+SP-018,"Refrigerator Capacitor 45uF #18",Refrigerator,2660,33,5
+SP-019,"AC Water Inlet Valve #19",AC,2780,34,5
+SP-020,"Washing Machine Evaporator Fan #20",Washing Machine,2900,35,5
+SP-021,"Refrigerator Compressor Unit #21",Refrigerator,3020,36,5
+SP-022,"AC Cooling Coil #22",AC,3140,37,5
+SP-023,"Washing Machine Thermostat Sensor #23",Washing Machine,3260,38,5
+SP-024,"Refrigerator Drain Pump #24",Refrigerator,3380,39,5
+SP-025,"AC Inverter PCB #25",AC,3500,15,5
+SP-026,"Washing Machine Fan Motor #26",Washing Machine,3620,16,5
+SP-027,"Refrigerator Door Gasket #27",Refrigerator,3740,17,5
+SP-028,"AC Capacitor 45uF #28",AC,3860,18,5
+SP-029,"Washing Machine Water Inlet Valve #29",Washing Machine,3980,19,5
+SP-030,"Refrigerator Evaporator Fan #30",Refrigerator,4100,20,5
+SP-031,"AC Compressor Unit #31",AC,4220,21,5
+SP-032,"Washing Machine Cooling Coil #32",Washing Machine,4340,22,5
+SP-033,"Refrigerator Thermostat Sensor #33",Refrigerator,4460,23,5
+SP-034,"AC Drain Pump #34",AC,4580,24,5
+SP-035,"Washing Machine Inverter PCB #35",Washing Machine,4700,25,5
+SP-036,"Refrigerator Fan Motor #36",Refrigerator,4820,26,5
+SP-037,"AC Door Gasket #37",AC,4940,27,5
+SP-038,"Washing Machine Capacitor 45uF #38",Washing Machine,5060,28,5
+SP-039,"Refrigerator Water Inlet Valve #39",Refrigerator,5180,29,5
+SP-040,"AC Evaporator Fan #40",AC,5300,30,5
+SP-041,"Washing Machine Compressor Unit #41",Washing Machine,5420,31,5
+SP-042,"Refrigerator Cooling Coil #42",Refrigerator,5540,32,5
+SP-043,"AC Thermostat Sensor #43",AC,5660,33,5
+SP-044,"Washing Machine Drain Pump #44",Washing Machine,5780,34,5
+SP-045,"Refrigerator Inverter PCB #45",Refrigerator,5900,35,5
+SP-046,"AC Fan Motor #46",AC,6020,36,5
+SP-047,"Washing Machine Door Gasket #47",Washing Machine,6140,37,5
+SP-048,"Refrigerator Capacitor 45uF #48",Refrigerator,6260,38,5
+SP-049,"AC Water Inlet Valve #49",AC,6380,39,5
+SP-050,"Washing Machine Evaporator Fan #50",Washing Machine,6500,15,5

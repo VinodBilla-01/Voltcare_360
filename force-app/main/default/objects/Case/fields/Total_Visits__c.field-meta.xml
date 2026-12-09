@@ -3,11 +3,15 @@
     <fullName>Total_Visits__c</fullName>
     <defaultValue>0</defaultValue>
     <description>Count of Service Visits linked to this Case (maintained by Service Visit flow US-12).</description>
+    <externalId>false</externalId>
     <inlineHelpText>Maintained automatically by flow with the total number of service visits.</inlineHelpText>
     <label>Total Visits</label>
     <precision>8</precision>
     <required>false</required>
     <scale>0</scale>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
     <type>Number</type>
     <unique>false</unique>
 </CustomField>

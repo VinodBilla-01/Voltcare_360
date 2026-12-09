@@ -5,5 +5,8 @@
     <inlineHelpText>Select the customer preferred date for technician visit.</inlineHelpText>
     <label>Preferred Visit Date</label>
     <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
     <type>Date</type>
 </CustomField>

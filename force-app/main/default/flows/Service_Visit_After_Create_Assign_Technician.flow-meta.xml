@@ -14,8 +14,10 @@
                 <elementReference>$Record.Id</elementReference>
             </value>
         </inputParameters>
+        <nameSegment>TechnicianAssignmentService</nameSegment>
     </actionCalls>
     <apiVersion>62.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
     <description>Calls TechnicianAssignmentService.assign when a Service Visit is created without a Technician.</description>
     <environments>Default</environments>
     <interviewLabel>Service Visit After Create Assign Technician {!$Flow.CurrentDateTime}</interviewLabel>

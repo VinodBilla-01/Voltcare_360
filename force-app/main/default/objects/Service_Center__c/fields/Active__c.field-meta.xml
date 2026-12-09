@@ -5,5 +5,7 @@
     <description>Indicates whether the service centre is currently operational.</description>
     <inlineHelpText>Check if this service centre is actively accepting cases.</inlineHelpText>
     <label>Active</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
     <type>Checkbox</type>
 </CustomField>

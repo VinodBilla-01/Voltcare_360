@@ -9,5 +9,6 @@
     <relationshipLabel>Customer Feedbacks</relationshipLabel>
     <relationshipName>Customer_Feedbacks</relationshipName>
     <required>false</required>
+    <trackTrending>false</trackTrending>
     <type>Lookup</type>
 </CustomField>

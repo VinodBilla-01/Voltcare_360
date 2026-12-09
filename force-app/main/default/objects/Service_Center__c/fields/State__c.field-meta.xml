@@ -5,12 +5,38 @@
     <inlineHelpText>Select the state covered by this service centre.</inlineHelpText>
     <label>State</label>
     <required>true</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
     <type>Picklist</type>
-    <valueSet><restricted>true</restricted><valueSetDefinition><sorted>false</sorted>
-        <value><fullName>Telangana</fullName><default>false</default><label>Telangana</label></value>
-        <value><fullName>Karnataka</fullName><default>false</default><label>Karnataka</label></value>
-        <value><fullName>Tamil Nadu</fullName><default>false</default><label>Tamil Nadu</label></value>
-        <value><fullName>California</fullName><default>false</default><label>California</label></value>
-        <value><fullName>Texas</fullName><default>false</default><label>Texas</label></value>
-    </valueSetDefinition></valueSet>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Telangana</fullName>
+                <default>false</default>
+                <label>Telangana</label>
+            </value>
+            <value>
+                <fullName>Karnataka</fullName>
+                <default>false</default>
+                <label>Karnataka</label>
+            </value>
+            <value>
+                <fullName>Tamil Nadu</fullName>
+                <default>false</default>
+                <label>Tamil Nadu</label>
+            </value>
+            <value>
+                <fullName>California</fullName>
+                <default>false</default>
+                <label>California</label>
+            </value>
+            <value>
+                <fullName>Texas</fullName>
+                <default>false</default>
+                <label>Texas</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
 </CustomField>

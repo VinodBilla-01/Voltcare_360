@@ -3,7 +3,7 @@
     <fullName>VR_01_Resolution_Notes_Required</fullName>
     <active>true</active>
     <description>Case cannot be Closed unless Resolution Notes is filled.</description>
-    <errorConditionFormula>NOT($Permission.Bypass_Validation) &amp;&amp; ISPICKVAL(Status, "Closed") &amp;&amp; ISBLANK(Resolution_Notes__c)</errorConditionFormula>
+    <errorConditionFormula>NOT($Permission.Bypass_Validation) &amp;&amp; ISPICKVAL(Status, &quot;Closed&quot;) &amp;&amp; ISBLANK(Resolution_Notes__c)</errorConditionFormula>
     <errorDisplayField>Resolution_Notes__c</errorDisplayField>
     <errorMessage>Resolution Notes must be filled before closing a Case.</errorMessage>
 </ValidationRule>

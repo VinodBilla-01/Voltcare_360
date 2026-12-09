@@ -1,0 +1,151 @@
+Asset_External_ID__c,Name,SerialNumber,Product_Category__c,Purchase_Date__c,Warranty_End_Date__c,Account.Customer_External_ID__c
+AST-0001,"VoltCare AC Unit 1",SN-VC-1,AC,2025-06-15,2027-06-15,CUST-0001
+AST-0002,"VoltCare Washing Machine Unit 2",SN-VC-2,Washing Machine,2025-06-15,2027-06-15,CUST-0002
+AST-0003,"VoltCare Refrigerator Unit 3",SN-VC-3,Refrigerator,2025-06-15,2026-01-15,CUST-0003
+AST-0004,"VoltCare AC Unit 4",SN-VC-4,AC,2025-06-15,2027-06-15,CUST-0004
+AST-0005,"VoltCare Washing Machine Unit 5",SN-VC-5,Washing Machine,2025-06-15,2027-06-15,CUST-0005
+AST-0006,"VoltCare Refrigerator Unit 6",SN-VC-6,Refrigerator,2025-06-15,2026-01-15,CUST-0006
+AST-0007,"VoltCare AC Unit 7",SN-VC-7,AC,2025-06-15,2027-06-15,CUST-0007
+AST-0008,"VoltCare Washing Machine Unit 8",SN-VC-8,Washing Machine,2025-06-15,2027-06-15,CUST-0008
+AST-0009,"VoltCare Refrigerator Unit 9",SN-VC-9,Refrigerator,2025-06-15,2026-01-15,CUST-0009
+AST-0010,"VoltCare AC Unit 10",SN-VC-10,AC,2025-06-15,2027-06-15,CUST-0010
+AST-0011,"VoltCare Washing Machine Unit 11",SN-VC-11,Washing Machine,2025-06-15,2027-06-15,CUST-0011
+AST-0012,"VoltCare Refrigerator Unit 12",SN-VC-12,Refrigerator,2025-06-15,2026-01-15,CUST-0012
+AST-0013,"VoltCare AC Unit 13",SN-VC-13,AC,2025-06-15,2027-06-15,CUST-0013
+AST-0014,"VoltCare Washing Machine Unit 14",SN-VC-14,Washing Machine,2025-06-15,2027-06-15,CUST-0014
+AST-0015,"VoltCare Refrigerator Unit 15",SN-VC-15,Refrigerator,2025-06-15,2026-01-15,CUST-0015
+AST-0016,"VoltCare AC Unit 16",SN-VC-16,AC,2025-06-15,2027-06-15,CUST-0016
+AST-0017,"VoltCare Washing Machine Unit 17",SN-VC-17,Washing Machine,2025-06-15,2027-06-15,CUST-0017
+AST-0018,"VoltCare Refrigerator Unit 18",SN-VC-18,Refrigerator,2025-06-15,2026-01-15,CUST-0018
+AST-0019,"VoltCare AC Unit 19",SN-VC-19,AC,2025-06-15,2027-06-15,CUST-0019
+AST-0020,"VoltCare Washing Machine Unit 20",SN-VC-20,Washing Machine,2025-06-15,2027-06-15,CUST-0020
+AST-0021,"VoltCare Refrigerator Unit 21",SN-VC-21,Refrigerator,2025-06-15,2026-01-15,CUST-0021
+AST-0022,"VoltCare AC Unit 22",SN-VC-22,AC,2025-06-15,2027-06-15,CUST-0022
+AST-0023,"VoltCare Washing Machine Unit 23",SN-VC-23,Washing Machine,2025-06-15,2027-06-15,CUST-0023
+AST-0024,"VoltCare Refrigerator Unit 24",SN-VC-24,Refrigerator,2025-06-15,2026-01-15,CUST-0024
+AST-0025,"VoltCare AC Unit 25",SN-VC-25,AC,2025-06-15,2027-06-15,CUST-0025
+AST-0026,"VoltCare Washing Machine Unit 26",SN-VC-26,Washing Machine,2025-06-15,2027-06-15,CUST-0026
+AST-0027,"VoltCare Refrigerator Unit 27",SN-VC-27,Refrigerator,2025-06-15,2026-01-15,CUST-0027
+AST-0028,"VoltCare AC Unit 28",SN-VC-28,AC,2025-06-15,2027-06-15,CUST-0028
+AST-0029,"VoltCare Washing Machine Unit 29",SN-VC-29,Washing Machine,2025-06-15,2027-06-15,CUST-0029
+AST-0030,"VoltCare Refrigerator Unit 30",SN-VC-30,Refrigerator,2025-06-15,2026-01-15,CUST-0030
+AST-0031,"VoltCare AC Unit 31",SN-VC-31,AC,2025-06-15,2027-06-15,CUST-0031
+AST-0032,"VoltCare Washing Machine Unit 32",SN-VC-32,Washing Machine,2025-06-15,2027-06-15,CUST-0032
+AST-0033,"VoltCare Refrigerator Unit 33",SN-VC-33,Refrigerator,2025-06-15,2026-01-15,CUST-0033
+AST-0034,"VoltCare AC Unit 34",SN-VC-34,AC,2025-06-15,2027-06-15,CUST-0034
+AST-0035,"VoltCare Washing Machine Unit 35",SN-VC-35,Washing Machine,2025-06-15,2027-06-15,CUST-0035
+AST-0036,"VoltCare Refrigerator Unit 36",SN-VC-36,Refrigerator,2025-06-15,2026-01-15,CUST-0036
+AST-0037,"VoltCare AC Unit 37",SN-VC-37,AC,2025-06-15,2027-06-15,CUST-0037
+AST-0038,"VoltCare Washing Machine Unit 38",SN-VC-38,Washing Machine,2025-06-15,2027-06-15,CUST-0038
+AST-0039,"VoltCare Refrigerator Unit 39",SN-VC-39,Refrigerator,2025-06-15,2026-01-15,CUST-0039
+AST-0040,"VoltCare AC Unit 40",SN-VC-40,AC,2025-06-15,2027-06-15,CUST-0040
+AST-0041,"VoltCare Washing Machine Unit 41",SN-VC-41,Washing Machine,2025-06-15,2027-06-15,CUST-0041
+AST-0042,"VoltCare Refrigerator Unit 42",SN-VC-42,Refrigerator,2025-06-15,2026-01-15,CUST-0042
+AST-0043,"VoltCare AC Unit 43",SN-VC-43,AC,2025-06-15,2027-06-15,CUST-0043
+AST-0044,"VoltCare Washing Machine Unit 44",SN-VC-44,Washing Machine,2025-06-15,2027-06-15,CUST-0044
+AST-0045,"VoltCare Refrigerator Unit 45",SN-VC-45,Refrigerator,2025-06-15,2026-01-15,CUST-0045
+AST-0046,"VoltCare AC Unit 46",SN-VC-46,AC,2025-06-15,2027-06-15,CUST-0046
+AST-0047,"VoltCare Washing Machine Unit 47",SN-VC-47,Washing Machine,2025-06-15,2027-06-15,CUST-0047
+AST-0048,"VoltCare Refrigerator Unit 48",SN-VC-48,Refrigerator,2025-06-15,2026-01-15,CUST-0048
+AST-0049,"VoltCare AC Unit 49",SN-VC-49,AC,2025-06-15,2027-06-15,CUST-0049
+AST-0050,"VoltCare Washing Machine Unit 50",SN-VC-50,Washing Machine,2025-06-15,2027-06-15,CUST-0050
+AST-0051,"VoltCare Refrigerator Unit 51",SN-VC-51,Refrigerator,2025-06-15,2026-01-15,CUST-0051
+AST-0052,"VoltCare AC Unit 52",SN-VC-52,AC,2025-06-15,2027-06-15,CUST-0052
+AST-0053,"VoltCare Washing Machine Unit 53",SN-VC-53,Washing Machine,2025-06-15,2027-06-15,CUST-0053
+AST-0054,"VoltCare Refrigerator Unit 54",SN-VC-54,Refrigerator,2025-06-15,2026-01-15,CUST-0054
+AST-0055,"VoltCare AC Unit 55",SN-VC-55,AC,2025-06-15,2027-06-15,CUST-0055
+AST-0056,"VoltCare Washing Machine Unit 56",SN-VC-56,Washing Machine,2025-06-15,2027-06-15,CUST-0056
+AST-0057,"VoltCare Refrigerator Unit 57",SN-VC-57,Refrigerator,2025-06-15,2026-01-15,CUST-0057
+AST-0058,"VoltCare AC Unit 58",SN-VC-58,AC,2025-06-15,2027-06-15,CUST-0058
+AST-0059,"VoltCare Washing Machine Unit 59",SN-VC-59,Washing Machine,2025-06-15,2027-06-15,CUST-0059
+AST-0060,"VoltCare Refrigerator Unit 60",SN-VC-60,Refrigerator,2025-06-15,2026-01-15,CUST-0060
+AST-0061,"VoltCare AC Unit 61",SN-VC-61,AC,2025-06-15,2027-06-15,CUST-0061
+AST-0062,"VoltCare Washing Machine Unit 62",SN-VC-62,Washing Machine,2025-06-15,2027-06-15,CUST-0062
+AST-0063,"VoltCare Refrigerator Unit 63",SN-VC-63,Refrigerator,2025-06-15,2026-01-15,CUST-0063
+AST-0064,"VoltCare AC Unit 64",SN-VC-64,AC,2025-06-15,2027-06-15,CUST-0064
+AST-0065,"VoltCare Washing Machine Unit 65",SN-VC-65,Washing Machine,2025-06-15,2027-06-15,CUST-0065
+AST-0066,"VoltCare Refrigerator Unit 66",SN-VC-66,Refrigerator,2025-06-15,2026-01-15,CUST-0066
+AST-0067,"VoltCare AC Unit 67",SN-VC-67,AC,2025-06-15,2027-06-15,CUST-0067
+AST-0068,"VoltCare Washing Machine Unit 68",SN-VC-68,Washing Machine,2025-06-15,2027-06-15,CUST-0068
+AST-0069,"VoltCare Refrigerator Unit 69",SN-VC-69,Refrigerator,2025-06-15,2026-01-15,CUST-0069
+AST-0070,"VoltCare AC Unit 70",SN-VC-70,AC,2025-06-15,2027-06-15,CUST-0070
+AST-0071,"VoltCare Washing Machine Unit 71",SN-VC-71,Washing Machine,2025-06-15,2027-06-15,CUST-0071
+AST-0072,"VoltCare Refrigerator Unit 72",SN-VC-72,Refrigerator,2025-06-15,2026-01-15,CUST-0072
+AST-0073,"VoltCare AC Unit 73",SN-VC-73,AC,2025-06-15,2027-06-15,CUST-0073
+AST-0074,"VoltCare Washing Machine Unit 74",SN-VC-74,Washing Machine,2025-06-15,2027-06-15,CUST-0074
+AST-0075,"VoltCare Refrigerator Unit 75",SN-VC-75,Refrigerator,2025-06-15,2026-01-15,CUST-0075
+AST-0076,"VoltCare AC Unit 76",SN-VC-76,AC,2025-06-15,2027-06-15,CUST-0076
+AST-0077,"VoltCare Washing Machine Unit 77",SN-VC-77,Washing Machine,2025-06-15,2027-06-15,CUST-0077
+AST-0078,"VoltCare Refrigerator Unit 78",SN-VC-78,Refrigerator,2025-06-15,2026-01-15,CUST-0078
+AST-0079,"VoltCare AC Unit 79",SN-VC-79,AC,2025-06-15,2027-06-15,CUST-0079
+AST-0080,"VoltCare Washing Machine Unit 80",SN-VC-80,Washing Machine,2025-06-15,2027-06-15,CUST-0080
+AST-0081,"VoltCare Refrigerator Unit 81",SN-VC-81,Refrigerator,2025-06-15,2026-01-15,CUST-0081
+AST-0082,"VoltCare AC Unit 82",SN-VC-82,AC,2025-06-15,2027-06-15,CUST-0082
+AST-0083,"VoltCare Washing Machine Unit 83",SN-VC-83,Washing Machine,2025-06-15,2027-06-15,CUST-0083
+AST-0084,"VoltCare Refrigerator Unit 84",SN-VC-84,Refrigerator,2025-06-15,2026-01-15,CUST-0084
+AST-0085,"VoltCare AC Unit 85",SN-VC-85,AC,2025-06-15,2027-06-15,CUST-0085
+AST-0086,"VoltCare Washing Machine Unit 86",SN-VC-86,Washing Machine,2025-06-15,2027-06-15,CUST-0086
+AST-0087,"VoltCare Refrigerator Unit 87",SN-VC-87,Refrigerator,2025-06-15,2026-01-15,CUST-0087
+AST-0088,"VoltCare AC Unit 88",SN-VC-88,AC,2025-06-15,2027-06-15,CUST-0088
+AST-0089,"VoltCare Washing Machine Unit 89",SN-VC-89,Washing Machine,2025-06-15,2027-06-15,CUST-0089
+AST-0090,"VoltCare Refrigerator Unit 90",SN-VC-90,Refrigerator,2025-06-15,2026-01-15,CUST-0090
+AST-0091,"VoltCare AC Unit 91",SN-VC-91,AC,2025-06-15,2027-06-15,CUST-0091
+AST-0092,"VoltCare Washing Machine Unit 92",SN-VC-92,Washing Machine,2025-06-15,2027-06-15,CUST-0092
+AST-0093,"VoltCare Refrigerator Unit 93",SN-VC-93,Refrigerator,2025-06-15,2026-01-15,CUST-0093
+AST-0094,"VoltCare AC Unit 94",SN-VC-94,AC,2025-06-15,2027-06-15,CUST-0094
+AST-0095,"VoltCare Washing Machine Unit 95",SN-VC-95,Washing Machine,2025-06-15,2027-06-15,CUST-0095
+AST-0096,"VoltCare Refrigerator Unit 96",SN-VC-96,Refrigerator,2025-06-15,2026-01-15,CUST-0096
+AST-0097,"VoltCare AC Unit 97",SN-VC-97,AC,2025-06-15,2027-06-15,CUST-0097
+AST-0098,"VoltCare Washing Machine Unit 98",SN-VC-98,Washing Machine,2025-06-15,2027-06-15,CUST-0098
+AST-0099,"VoltCare Refrigerator Unit 99",SN-VC-99,Refrigerator,2025-06-15,2026-01-15,CUST-0099
+AST-0100,"VoltCare AC Unit 100",SN-VC-100,AC,2025-06-15,2027-06-15,CUST-0100
+AST-0101,"VoltCare Washing Machine Unit 101",SN-VC-101,Washing Machine,2025-06-15,2027-06-15,CUST-0001
+AST-0102,"VoltCare Refrigerator Unit 102",SN-VC-102,Refrigerator,2025-06-15,2026-01-15,CUST-0002
+AST-0103,"VoltCare AC Unit 103",SN-VC-103,AC,2025-06-15,2027-06-15,CUST-0003
+AST-0104,"VoltCare Washing Machine Unit 104",SN-VC-104,Washing Machine,2025-06-15,2027-06-15,CUST-0004
+AST-0105,"VoltCare Refrigerator Unit 105",SN-VC-105,Refrigerator,2025-06-15,2026-01-15,CUST-0005
+AST-0106,"VoltCare AC Unit 106",SN-VC-106,AC,2025-06-15,2027-06-15,CUST-0006
+AST-0107,"VoltCare Washing Machine Unit 107",SN-VC-107,Washing Machine,2025-06-15,2027-06-15,CUST-0007
+AST-0108,"VoltCare Refrigerator Unit 108",SN-VC-108,Refrigerator,2025-06-15,2026-01-15,CUST-0008
+AST-0109,"VoltCare AC Unit 109",SN-VC-109,AC,2025-06-15,2027-06-15,CUST-0009
+AST-0110,"VoltCare Washing Machine Unit 110",SN-VC-110,Washing Machine,2025-06-15,2027-06-15,CUST-0010
+AST-0111,"VoltCare Refrigerator Unit 111",SN-VC-111,Refrigerator,2025-06-15,2026-01-15,CUST-0011
+AST-0112,"VoltCare AC Unit 112",SN-VC-112,AC,2025-06-15,2027-06-15,CUST-0012
+AST-0113,"VoltCare Washing Machine Unit 113",SN-VC-113,Washing Machine,2025-06-15,2027-06-15,CUST-0013
+AST-0114,"VoltCare Refrigerator Unit 114",SN-VC-114,Refrigerator,2025-06-15,2026-01-15,CUST-0014
+AST-0115,"VoltCare AC Unit 115",SN-VC-115,AC,2025-06-15,2027-06-15,CUST-0015
+AST-0116,"VoltCare Washing Machine Unit 116",SN-VC-116,Washing Machine,2025-06-15,2027-06-15,CUST-0016
+AST-0117,"VoltCare Refrigerator Unit 117",SN-VC-117,Refrigerator,2025-06-15,2026-01-15,CUST-0017
+AST-0118,"VoltCare AC Unit 118",SN-VC-118,AC,2025-06-15,2027-06-15,CUST-0018
+AST-0119,"VoltCare Washing Machine Unit 119",SN-VC-119,Washing Machine,2025-06-15,2027-06-15,CUST-0019
+AST-0120,"VoltCare Refrigerator Unit 120",SN-VC-120,Refrigerator,2025-06-15,2026-01-15,CUST-0020
+AST-0121,"VoltCare AC Unit 121",SN-VC-121,AC,2025-06-15,2027-06-15,CUST-0021
+AST-0122,"VoltCare Washing Machine Unit 122",SN-VC-122,Washing Machine,2025-06-15,2027-06-15,CUST-0022
+AST-0123,"VoltCare Refrigerator Unit 123",SN-VC-123,Refrigerator,2025-06-15,2026-01-15,CUST-0023
+AST-0124,"VoltCare AC Unit 124",SN-VC-124,AC,2025-06-15,2027-06-15,CUST-0024
+AST-0125,"VoltCare Washing Machine Unit 125",SN-VC-125,Washing Machine,2025-06-15,2027-06-15,CUST-0025
+AST-0126,"VoltCare Refrigerator Unit 126",SN-VC-126,Refrigerator,2025-06-15,2026-01-15,CUST-0026
+AST-0127,"VoltCare AC Unit 127",SN-VC-127,AC,2025-06-15,2027-06-15,CUST-0027
+AST-0128,"VoltCare Washing Machine Unit 128",SN-VC-128,Washing Machine,2025-06-15,2027-06-15,CUST-0028
+AST-0129,"VoltCare Refrigerator Unit 129",SN-VC-129,Refrigerator,2025-06-15,2026-01-15,CUST-0029
+AST-0130,"VoltCare AC Unit 130",SN-VC-130,AC,2025-06-15,2027-06-15,CUST-0030
+AST-0131,"VoltCare Washing Machine Unit 131",SN-VC-131,Washing Machine,2025-06-15,2027-06-15,CUST-0031
+AST-0132,"VoltCare Refrigerator Unit 132",SN-VC-132,Refrigerator,2025-06-15,2026-01-15,CUST-0032
+AST-0133,"VoltCare AC Unit 133",SN-VC-133,AC,2025-06-15,2027-06-15,CUST-0033
+AST-0134,"VoltCare Washing Machine Unit 134",SN-VC-134,Washing Machine,2025-06-15,2027-06-15,CUST-0034
+AST-0135,"VoltCare Refrigerator Unit 135",SN-VC-135,Refrigerator,2025-06-15,2026-01-15,CUST-0035
+AST-0136,"VoltCare AC Unit 136",SN-VC-136,AC,2025-06-15,2027-06-15,CUST-0036
+AST-0137,"VoltCare Washing Machine Unit 137",SN-VC-137,Washing Machine,2025-06-15,2027-06-15,CUST-0037
+AST-0138,"VoltCare Refrigerator Unit 138",SN-VC-138,Refrigerator,2025-06-15,2026-01-15,CUST-0038
+AST-0139,"VoltCare AC Unit 139",SN-VC-139,AC,2025-06-15,2027-06-15,CUST-0039
+AST-0140,"VoltCare Washing Machine Unit 140",SN-VC-140,Washing Machine,2025-06-15,2027-06-15,CUST-0040
+AST-0141,"VoltCare Refrigerator Unit 141",SN-VC-141,Refrigerator,2025-06-15,2026-01-15,CUST-0041
+AST-0142,"VoltCare AC Unit 142",SN-VC-142,AC,2025-06-15,2027-06-15,CUST-0042
+AST-0143,"VoltCare Washing Machine Unit 143",SN-VC-143,Washing Machine,2025-06-15,2027-06-15,CUST-0043
+AST-0144,"VoltCare Refrigerator Unit 144",SN-VC-144,Refrigerator,2025-06-15,2026-01-15,CUST-0044
+AST-0145,"VoltCare AC Unit 145",SN-VC-145,AC,2025-06-15,2027-06-15,CUST-0045
+AST-0146,"VoltCare Washing Machine Unit 146",SN-VC-146,Washing Machine,2025-06-15,2027-06-15,CUST-0046
+AST-0147,"VoltCare Refrigerator Unit 147",SN-VC-147,Refrigerator,2025-06-15,2026-01-15,CUST-0047
+AST-0148,"VoltCare AC Unit 148",SN-VC-148,AC,2025-06-15,2027-06-15,CUST-0048
+AST-0149,"VoltCare Washing Machine Unit 149",SN-VC-149,Washing Machine,2025-06-15,2027-06-15,CUST-0049
+AST-0150,"VoltCare Refrigerator Unit 150",SN-VC-150,Refrigerator,2025-06-15,2026-01-15,CUST-0050

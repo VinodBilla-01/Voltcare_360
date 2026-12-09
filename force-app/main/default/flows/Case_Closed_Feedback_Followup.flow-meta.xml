@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Flow xmlns="http://soap.sforce.com/2006/04/metadata">
     <apiVersion>62.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
     <description>Creates a feedback follow-up Task 2 days after a Case is Closed unless reopened.</description>
     <environments>Default</environments>
     <interviewLabel>Case Closed Feedback Followup {!$Flow.CurrentDateTime}</interviewLabel>

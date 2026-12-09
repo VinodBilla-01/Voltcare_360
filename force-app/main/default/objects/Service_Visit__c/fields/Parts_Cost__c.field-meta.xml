@@ -7,5 +7,7 @@
     <summarizedField>Part_Usage__c.Line_Total__c</summarizedField>
     <summaryForeignKey>Part_Usage__c.Service_Visit__c</summaryForeignKey>
     <summaryOperation>sum</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
     <type>Summary</type>
 </CustomField>

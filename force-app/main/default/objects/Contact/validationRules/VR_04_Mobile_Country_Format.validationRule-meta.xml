@@ -4,8 +4,8 @@
     <active>true</active>
     <description>Mobile must match Contact Mailing Country: 10 digits starting with 6-9 for India, 10 digits for United States.</description>
     <errorConditionFormula>NOT($Permission.Bypass_Validation) &amp;&amp; NOT(ISBLANK(MobilePhone)) &amp;&amp; (
-    (MailingCountry = "India" &amp;&amp; NOT(REGEX(MobilePhone, "^[6-9][0-9]{9}$"))) ||
-    ((MailingCountry = "United States" || MailingCountry = "USA") &amp;&amp; NOT(REGEX(MobilePhone, "^[0-9]{10}$")))
+    (MailingCountry = &quot;India&quot; &amp;&amp; NOT(REGEX(MobilePhone, &quot;^[6-9][0-9]{9}$&quot;))) ||
+    ((MailingCountry = &quot;United States&quot; || MailingCountry = &quot;USA&quot;) &amp;&amp; NOT(REGEX(MobilePhone, &quot;^[0-9]{10}$&quot;)))
 )</errorConditionFormula>
     <errorDisplayField>MobilePhone</errorDisplayField>
     <errorMessage>Mobile must be 10 digits starting with 6-9 for India, or 10 digits for the United States.</errorMessage>

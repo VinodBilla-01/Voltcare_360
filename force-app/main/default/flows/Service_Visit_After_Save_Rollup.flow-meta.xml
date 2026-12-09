@@ -26,8 +26,10 @@
                 <elementReference>$Flow.FaultMessage</elementReference>
             </value>
         </inputParameters>
+        <nameSegment>emailSimple</nameSegment>
     </actionCalls>
     <apiVersion>62.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
     <assignments>
         <name>Accumulate_Visit_Metrics</name>
         <label>Accumulate Visit Metrics</label>

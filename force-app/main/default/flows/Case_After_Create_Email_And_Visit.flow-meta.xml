@@ -26,6 +26,7 @@
                 <elementReference>$Flow.FaultMessage</elementReference>
             </value>
         </inputParameters>
+        <nameSegment>emailSimple</nameSegment>
     </actionCalls>
     <actionCalls>
         <name>Send_Customer_Case_Confirmation</name>
@@ -59,8 +60,10 @@
                 <elementReference>Email_Body</elementReference>
             </value>
         </inputParameters>
+        <nameSegment>emailSimple</nameSegment>
     </actionCalls>
     <apiVersion>62.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
     <decisions>
         <name>Check_Contact_Email</name>
         <label>Check Contact Email</label>
@@ -113,17 +116,17 @@
     <formulas>
         <name>Email_Body</name>
         <dataType>String</dataType>
-        <expression>"Hello, your VoltCare 360 service request has been logged. Reference Case Number: " &amp; {!$Record.CaseNumber}</expression>
+        <expression>&quot;Hello, your VoltCare 360 service request has been logged. Reference Case Number: &quot; &amp; {!$Record.CaseNumber}</expression>
     </formulas>
     <formulas>
         <name>Email_Subject</name>
         <dataType>String</dataType>
-        <expression>"VoltCare 360 Service Request Confirmation - Case #" &amp; {!$Record.CaseNumber}</expression>
+        <expression>&quot;VoltCare 360 Service Request Confirmation - Case #&quot; &amp; {!$Record.CaseNumber}</expression>
     </formulas>
     <formulas>
         <name>Scheduled_DateTime_Formula</name>
         <dataType>DateTime</dataType>
-        <expression>DATETIMEVALUE(TEXT({!$Record.Preferred_Visit_Date__c}) &amp; " 10:00:00")</expression>
+        <expression>DATETIMEVALUE(TEXT({!$Record.Preferred_Visit_Date__c}) &amp; &quot; 10:00:00&quot;)</expression>
     </formulas>
     <interviewLabel>Case After Create Email And Visit {!$Flow.CurrentDateTime}</interviewLabel>
     <label>Case After Create Email And Visit</label>

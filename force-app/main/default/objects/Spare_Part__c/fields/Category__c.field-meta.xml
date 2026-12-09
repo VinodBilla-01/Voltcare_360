@@ -5,10 +5,28 @@
     <inlineHelpText>Select the appliance category for this part.</inlineHelpText>
     <label>Category</label>
     <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
     <type>Picklist</type>
-    <valueSet><restricted>true</restricted><valueSetDefinition><sorted>false</sorted>
-        <value><fullName>AC</fullName><default>false</default><label>AC</label></value>
-        <value><fullName>Washing Machine</fullName><default>false</default><label>Washing Machine</label></value>
-        <value><fullName>Refrigerator</fullName><default>false</default><label>Refrigerator</label></value>
-    </valueSetDefinition></valueSet>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>AC</fullName>
+                <default>false</default>
+                <label>AC</label>
+            </value>
+            <value>
+                <fullName>Washing Machine</fullName>
+                <default>false</default>
+                <label>Washing Machine</label>
+            </value>
+            <value>
+                <fullName>Refrigerator</fullName>
+                <default>false</default>
+                <label>Refrigerator</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
 </CustomField>

@@ -5,10 +5,27 @@
     <inlineHelpText>Select AC, Washing Machine, or Refrigerator.</inlineHelpText>
     <label>Product Category</label>
     <required>false</required>
+    <trackHistory>false</trackHistory>
     <type>Picklist</type>
-    <valueSet><restricted>true</restricted><valueSetDefinition><sorted>false</sorted>
-        <value><fullName>AC</fullName><default>false</default><label>AC</label></value>
-        <value><fullName>Washing Machine</fullName><default>false</default><label>Washing Machine</label></value>
-        <value><fullName>Refrigerator</fullName><default>false</default><label>Refrigerator</label></value>
-    </valueSetDefinition></valueSet>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>AC</fullName>
+                <default>false</default>
+                <label>AC</label>
+            </value>
+            <value>
+                <fullName>Washing Machine</fullName>
+                <default>false</default>
+                <label>Washing Machine</label>
+            </value>
+            <value>
+                <fullName>Refrigerator</fullName>
+                <default>false</default>
+                <label>Refrigerator</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
 </CustomField>

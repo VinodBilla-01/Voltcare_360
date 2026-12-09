@@ -1,11 +1,12 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
-  <fullName>Unit_Price_at_Use__c</fullName>
-  <description>Stamped unit price of the spare part at the time of service to preserve historical pricing.</description>
-  <inlineHelpText>Unit price stamped when the part was used.</inlineHelpText>
-  <label>Unit Price at Use</label>
-  <precision>12</precision>
-  <required>false</required>
-  <scale>2</scale>
-  <type>Currency</type>
+    <fullName>Unit_Price_at_Use__c</fullName>
+    <description>Stamped unit price of the spare part at the time of service to preserve historical pricing.</description>
+    <inlineHelpText>Unit price stamped when the part was used.</inlineHelpText>
+    <label>Unit Price at Use</label>
+    <precision>12</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
 </CustomField>

@@ -3,8 +3,20 @@
     <fullName>Complaint Process</fullName>
     <description>Support process for Complaint cases.</description>
     <isActive>true</isActive>
-    <values><fullName>New</fullName><default>true</default></values>
-    <values><fullName>Working</fullName><default>false</default></values>
-    <values><fullName>Escalated</fullName><default>false</default></values>
-    <values><fullName>Closed</fullName><default>false</default></values>
+    <values>
+        <fullName>Closed</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Escalated</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>New</fullName>
+        <default>true</default>
+    </values>
+    <values>
+        <fullName>Working</fullName>
+        <default>false</default>
+    </values>
 </BusinessProcess>
