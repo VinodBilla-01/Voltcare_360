@@ -18,3 +18,6 @@ Enterprise after-sales field service and spare-parts CRM built on Salesforce Ser
 2. Authenticate org: sf org login web --alias VoltCare360
 3. Deploy metadata: sf project deploy start --source-dir force-app/main/default --target-org VoltCare360
 4. Run Apex tests (11/11 Passing | 86% Coverage): sf apex run test --test-level RunLocalTests --code-coverage --result-format human --wait 10 --target-org VoltCare360
+
+## Project Documentation
+- Full Project Documentation (Epics 1–7): https://docs.google.com/document/d/1eq1nl6KtiU-iM36y2Uu2AVn56uTag7_t/edit
